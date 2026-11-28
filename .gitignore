@@ -10,3 +10,8 @@ yarn-error.log*
 
 .claude/settings.local.json
 .qoder/settings.local.json
+
+# 遗留文件（与站点无关）
+CLAUDE-FABLE-5.md
+test-visual.js
+view-blog.js

@@ -63,7 +63,9 @@ export function AuthorPanel() {
 
   const metrics = [
     { label: 'RAM', value: `${ram.value}%`, status: ram.status },
-    { label: 'ICE', value: `${ice.value}%`, status: ice.status },
+    // ICE 固定使用主色（metric-nominal → --md-tone-ok → --md-primary），
+    // 与 NETRUNNER 角色色保持一致，不随数值漂移变色
+    { label: 'ICE', value: `${ice.value}%`, status: 'nominal' as const },
     { label: 'UPLINK', value: `${uplink.value}MS`, status: uplink.status },
   ];
 

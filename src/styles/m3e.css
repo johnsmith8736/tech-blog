@@ -15,11 +15,11 @@
   --md-secondary-container: #cbe9ef;
   --md-on-secondary-container: #052024;
 
-  /* ── Tertiary：暖金 ── */
-  --md-tertiary: #7c5800;
+  /* ── Tertiary：靛蓝（原暖金，按需求改蓝）── */
+  --md-tertiary: #475a9c;
   --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #ffd28a;
-  --md-on-tertiary-container: #271900;
+  --md-tertiary-container: #dbe0ff;
+  --md-on-tertiary-container: #00174a;
 
   /* ── Error ── */
   --md-error: #ba1a1a;
@@ -98,10 +98,10 @@
   --md-secondary-container: #334b49;
   --md-on-secondary-container: #cbe9e5;
 
-  --md-tertiary: #ffbb49;
-  --md-on-tertiary: #442b00;
-  --md-tertiary-container: #614400;
-  --md-on-tertiary-container: #ffd28a;
+  --md-tertiary: #b6c3ff;
+  --md-on-tertiary: #00206b;
+  --md-tertiary-container: #2c3f75;
+  --md-on-tertiary-container: #dbe0ff;
 
   --md-error: #ffb4ab;
   --md-on-error: #691a1a;
@@ -507,7 +507,7 @@ button {
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--md-tertiary);
+  color: var(--md-primary);
   transition: transform var(--m3-dur-medium) var(--m3-ease-spring),
     opacity var(--m3-dur-short) var(--m3-ease-emphasized);
 }
@@ -1807,7 +1807,7 @@ button {
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--md-tertiary);
+  color: var(--md-primary);
 }
 
 .about-section {
@@ -2040,7 +2040,12 @@ button {
   }
 
   .site-search input {
-    width: 100px;
+    width: 90px;
+  }
+
+  /* 窄屏收起品牌文字，为搜索框留位（站名在 Hero/Feed 面板仍可见） */
+  .brand-name {
+    display: none;
   }
 
   .featured-grid {
